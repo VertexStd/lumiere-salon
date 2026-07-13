@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf7f2;
+  color: #374151;
+}
+
+.dark body {
+  background-color: #14181f;
+  color: #c9cdd4;
+}
+
+::selection {
+  background: #c8a96a;
+  color: #20241a;
+}
+
+@layer components {
+  /* eyebrow label used above every section title */
+  .eyebrow {
+    @apply flex items-center gap-3 text-[12px] tracking-[0.22em] uppercase text-gold font-semibold mb-4;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply w-7 h-px bg-gold;
+  }
+  .eyebrow.center::before {
+    display: none;
+  }
+
+  /* signature element: gold underline that draws itself on scroll reveal */
+  .gold-draw {
+    @apply relative inline-block;
+  }
+  .gold-draw::after {
+    content: "";
+    @apply absolute left-0 -bottom-1.5 h-px w-full bg-gold origin-left scale-x-0 transition-transform duration-[1000ms] ease-out;
+  }
+  .gold-draw.in-view::after {
+    @apply scale-x-100;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 rounded px-8 py-4 text-[13px] tracking-[0.12em] uppercase font-semibold transition-all duration-300 whitespace-nowrap;
+  }
+  .btn-gold {
+    @apply bg-gold text-[#20241a] hover:bg-gold-dark hover:-translate-y-0.5 hover:shadow-[0_14px_30px_-12px_rgba(200,169,106,0.55)];
+  }
+  .btn-outline {
+    @apply border border-white/55 text-white hover:bg-white/10 hover:border-white;
+  }
+  .btn-outline-dark {
+    @apply border border-primary text-primary hover:bg-primary hover:text-cream dark:border-cream dark:text-cream dark:hover:bg-cream dark:hover:text-primary;
+  }
+  .btn-sm {
+    @apply px-5 py-2.5 text-[11px];
+  }
+
+  .section-title {
+    @apply font-serif text-[clamp(32px,4vw,48px)] leading-[1.15] text-primary dark:text-cream mb-4 font-medium;
+  }
+  .section-sub {
+    @apply text-[17px] text-bodytext dark:text-[#c9cdd4] max-w-xl;
+  }
+}

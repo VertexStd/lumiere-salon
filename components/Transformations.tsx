@@ -5,14 +5,14 @@ import { transformations } from "@/data/transformations";
 
 export default function Transformations() {
   return (
-    <section className="py-28 md:py-[72px] bg-white dark:bg-[#1b212b]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section className="py-[72px] md:py-28 bg-white dark:bg-[#1b212b]">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Real Results"
           title="Featured transformations."
           subtitle="A closer look at the work — the products, the process and the time behind each result."
         />
-        <div className="grid grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {transformations.map((t, i) => (
             <Reveal key={t.title} delay={(i % 3) * 0.08}>
               <div className="bg-cream dark:bg-[#14181f] border border-borderc dark:border-white/10 rounded-sm overflow-hidden h-full">

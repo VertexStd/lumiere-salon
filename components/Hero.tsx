@@ -22,7 +22,7 @@ export default function Hero() {
       <div className="absolute w-[140px] h-[140px] rounded-full border border-gold/50 bottom-[16%] right-[22%] animate-float [animation-delay:2s]" />
       <div className="absolute w-[90px] h-[90px] rounded-full border border-gold/35 top-[38%] right-[2%] animate-float [animation-delay:4s]" />
 
-      <div className="relative z-10 max-w-container mx-auto px-8 sm:px-5 pt-16 max-w-[760px]">
+      <div className="relative z-10 max-w-container mx-auto px-5 sm:px-8 pt-16 max-w-[760px]">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}

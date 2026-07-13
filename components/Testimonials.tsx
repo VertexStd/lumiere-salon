@@ -5,15 +5,15 @@ import { testimonials } from "@/data/testimonials";
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-28 md:py-[72px] bg-rose dark:bg-[#241f22]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="testimonials" className="py-[72px] md:py-28] bg-rose dark:bg-[#241f22]">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Client Words"
           title="Trusted, appointment after appointment."
           center
           className="max-w-lg"
         />
-        <div className="grid grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {testimonials.map((t, i) => (
             <Reveal key={t.name} delay={(i % 3) * 0.08}>
               <div className="bg-white dark:bg-[#1b212b] border border-borderc dark:border-white/10 rounded-sm p-8 h-full">

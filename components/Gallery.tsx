@@ -32,15 +32,15 @@ export default function Gallery() {
   }, [activeIndex, close, prev, next]);
 
   return (
-    <section id="gallery" className="py-28 md:py-[72px] bg-rose dark:bg-[#241f22]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="gallery" className="py-[72px] md:py-28 bg-rose dark:bg-[#241f22]">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="The Salon"
           title="A look inside."
           subtitle="Editorial glimpses of the work, the space and the artistry behind every appointment."
         />
 
-        <div className="grid grid-cols-4 sm:grid-cols-2 auto-rows-[190px] sm:auto-rows-[170px] gap-3.5">
+        <div className="grid grid-cols-2 md:grid-cols-4 auto-rows-[150px] sm:auto-rows-[170px] md:auto-rows-[190px] gap-3.5">
           {galleryItems.map((item, i) => (
             <button
               key={item.caption}
@@ -71,7 +71,7 @@ export default function Gallery() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 bg-[#0a0c0f]/95 z-[3000] flex items-center justify-center p-10 sm:p-4"
+            className="fixed inset-0 bg-[#0a0c0f]/95 z-[3000] flex items-center justify-center p-4 sm:p-10"
             onClick={close}
           >
             <button

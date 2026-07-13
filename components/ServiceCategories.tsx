@@ -12,8 +12,8 @@ const icons = {
 
 export default function ServiceCategories() {
   return (
-    <section id="services" className="py-28 md:py-[72px] bg-white dark:bg-[#1b212b]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="services" className="py-[72px] md:py-28 bg-white dark:bg-[#1b212b]">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Our Craft"
           title="Services, by discipline."

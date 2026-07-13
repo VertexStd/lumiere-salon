@@ -10,8 +10,8 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section id="faq" className="py-28 md:py-[72px] bg-white dark:bg-[#1b212b]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="faq" className="py-[72px] md:py-28 bg-white dark:bg-[#1b212b]">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading eyebrow="Good to Know" title="Frequently asked questions." center />
         <div className="max-w-[800px] mx-auto">
           {faqs.map((faq, i) => {

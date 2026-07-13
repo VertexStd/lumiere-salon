@@ -49,7 +49,7 @@ export default function Header() {
         Crafted by <span className="text-gold/80">Vertex Studio</span>
       </span>
 
-      <div className="max-w-container mx-auto px-8 sm:px-5 flex items-center justify-between">
+      <div className="max-w-container mx-auto px-5 sm:px-8 flex items-center justify-between">
         <a
           href="#home"
           className={clsx(

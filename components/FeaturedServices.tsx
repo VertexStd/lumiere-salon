@@ -6,14 +6,14 @@ import { featuredServices } from "@/data/services";
 
 export default function FeaturedServices() {
   return (
-    <section className="py-28 md:py-[72px]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section className="py-[72px] md:py-28">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Signature Treatments"
           title="Most requested."
           subtitle="A curated selection of the treatments our clients return for, season after season."
         />
-        <div className="grid grid-cols-4 lg:grid-cols-2 sm:grid-cols-1 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {featuredServices.map((s, i) => (
             <Reveal key={s.slug} delay={(i % 4) * 0.06}>
               <div className="group bg-white dark:bg-[#1b212b] border border-borderc dark:border-white/10 rounded-sm overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_30px_60px_-28px_rgba(31,41,55,0.25)] h-full flex flex-col">

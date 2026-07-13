@@ -37,15 +37,15 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-28 md:py-[72px]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="contact" className="py-[72px] md:py-28">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Reach Us"
           title="Reserve your appointment."
           subtitle="Tell us what you're dreaming of, and our concierge team will confirm your slot within one business day."
         />
 
-        <div className="grid grid-cols-[1.1fr_0.9fr] md:grid-cols-1 gap-16 md:gap-10 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-[1.1fr_0.9fr] gap-10 md:gap-16 items-start">
           <Reveal>
             <div>
               {[
@@ -84,17 +84,17 @@ export default function Contact() {
                 />
               </div>
 
-              <div className="mt-6 px-4.5 py-3.5 bg-rose dark:bg-[#241f22] border-l-2 border-gold text-[12.5px] text-bodytext dark:text-[#c9cdd4]">
+              <div className="mt-6 px-[18px] py-3.5 bg-rose dark:bg-[#241f22] border-l-2 border-gold text-[12.5px] text-bodytext dark:text-[#c9cdd4]">
                 We usually confirm appointments within one business day.
               </div>
             </div>
           </Reveal>
 
           <Reveal delay={0.1}>
-            <div className="bg-white dark:bg-[#1b212b] border border-borderc dark:border-white/10 rounded-sm p-10 sm:p-6">
+            <div className="bg-white dark:bg-[#1b212b] border border-borderc dark:border-white/10 rounded-sm p-6 sm:p-10">
               {isSubmitSuccessful ? (
                 <div className="text-center py-8 px-2.5">
-                  <div className="w-[52px] h-[52px] rounded-full bg-rose dark:bg-[#241f22] text-success flex items-center justify-center mx-auto mb-4.5">
+                  <div className="w-[52px] h-[52px] rounded-full bg-rose dark:bg-[#241f22] text-success flex items-center justify-center mx-auto mb-[18px]">
                     <Check size={24} />
                   </div>
                   <h4 className="font-serif text-lg text-primary dark:text-cream mb-2">Request received</h4>
@@ -103,8 +103,8 @@ export default function Contact() {
                   </p>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-4.5">
-                  <div className="grid grid-cols-2 sm:grid-cols-1 gap-4.5">
+                <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-[18px]">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-[18px]">
                     <Field label="Full Name" error={errors.name}>
                       <input {...register("name", { required: "Please enter your name" })} placeholder="Your name" />
                     </Field>
@@ -112,7 +112,7 @@ export default function Contact() {
                       <input {...register("phone", { required: "Please enter your phone" })} placeholder="+39 ..." />
                     </Field>
                   </div>
-                  <div className="grid grid-cols-2 sm:grid-cols-1 gap-4.5">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-[18px]">
                     <Field label="Email" error={errors.email}>
                       <input
                         type="email"

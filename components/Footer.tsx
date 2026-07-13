@@ -23,8 +23,8 @@ export default function Footer() {
 
   return (
     <footer className="bg-primary dark:bg-[#0d1117] text-white/70 pt-20 pb-8">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
-        <div className="grid grid-cols-[1.6fr_1fr_1fr_1.2fr] md:grid-cols-2 sm:grid-cols-1 gap-12 md:gap-9 pb-16 border-b border-white/10">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.2fr] gap-9 md:gap-12 pb-16 border-b border-white/10">
           <div>
             <div className="font-serif text-2xl text-white mb-4">
               Lumière <span className="text-gold">&</span> Co.
@@ -97,7 +97,7 @@ export default function Footer() {
                 placeholder={joined ? "Thank you!" : "Your email"}
                 className="flex-1 bg-transparent border-0 px-3.5 py-3 text-[13px] text-white placeholder:text-white/50 focus:outline-none"
               />
-              <button className="bg-gold text-[#20241a] px-4.5 text-xs uppercase tracking-wider font-bold">
+              <button className="bg-gold text-[#20241a] px-[18px] text-xs uppercase tracking-wider font-bold">
                 Join
               </button>
             </form>

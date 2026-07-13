@@ -6,8 +6,8 @@ import { team } from "@/data/team";
 
 export default function Team() {
   return (
-    <section id="team" className="py-28 md:py-[72px]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="team" className="py-[72px] md:py-28">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Meet the Experts"
           title="The hands behind the work."
@@ -15,7 +15,7 @@ export default function Team() {
           center
           className="max-w-lg"
         />
-        <div className="grid grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-7">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
           {team.map((member, i) => (
             <Reveal key={member.name} delay={(i % 3) * 0.08}>
               <div className="bg-white dark:bg-[#1b212b] border border-borderc dark:border-white/10 rounded-sm overflow-hidden group">

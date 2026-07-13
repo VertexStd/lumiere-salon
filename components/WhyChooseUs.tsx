@@ -26,19 +26,19 @@ const reasons = [
 
 export default function WhyChooseUs() {
   return (
-    <section id="about" className="py-28 md:py-[72px]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="about" className="py-[72px] md:py-28">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Why Lumière"
           title="A standard of care you can feel."
           subtitle="Every detail — from the water temperature to the weight of a hairbrush — is considered. This is what eighteen years of devotion to craft looks like."
         />
         <Reveal>
-          <div className="grid grid-cols-4 md:grid-cols-2 sm:grid-cols-1 gap-px bg-borderc dark:bg-white/10 border border-borderc dark:border-white/10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-borderc dark:bg-white/10 border border-borderc dark:border-white/10">
             {reasons.map((r) => (
               <div
                 key={r.num}
-                className="bg-white dark:bg-[#1b212b] p-11 sm:p-8 transition-colors duration-300 hover:bg-rose dark:hover:bg-[#241f22]"
+                className="bg-white dark:bg-[#1b212b] p-8 sm:p-11 transition-colors duration-300 hover:bg-rose dark:hover:bg-[#241f22]"
               >
                 <div className="font-serif text-[13px] text-gold tracking-wider mb-5">{r.num}</div>
                 <h3 className="font-serif text-[19px] text-primary dark:text-cream mb-2.5">{r.title}</h3>

@@ -6,8 +6,8 @@ import clsx from "clsx";
 
 export default function Packages() {
   return (
-    <section id="packages" className="py-28 md:py-[72px]">
-      <div className="max-w-container mx-auto px-8 sm:px-5">
+    <section id="packages" className="py-[72px] md:py-28">
+      <div className="max-w-container mx-auto px-5 sm:px-8">
         <SectionHeading
           eyebrow="Beauty Packages"
           title="Curated for every occasion."
@@ -15,7 +15,7 @@ export default function Packages() {
           center
           className="max-w-lg"
         />
-        <div className="grid grid-cols-5 lg:grid-cols-3 sm:grid-cols-1 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
           {packages.map((pkg, i) => (
             <Reveal key={pkg.name} delay={i * 0.05}>
               <div
